@@ -1,0 +1,75 @@
+body {
+  background-color: blue;
+  color: green;
+  font-family: 'Comic Sans MS', sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+body{
+    background-color: black;
+    color: white;
+}<h1>Formação de <span>Front-end</span></h1>h1{
+            font-weight: bold;
+}
+ 
+span{
+            color: #22D4FD;
+            border: 1px solid #22D4FD;
+            padding: 10px;
+}# 🕹️ PLAYER 1: [Seu Nome/Username] entrou no jogo!
+
+<p align="center">
+  <img src="https://giphy.com" width="400" alt="Pixel Art Game Over/Start">
+</p>
+
+## 📊 Status do Personagem
+
+```text
+Classe: Desenvolvedor Full-Stack
+Nível: 25 🛡️
+HP: ██████████████████▒ 95%
+MP: ████████████░░░░░░ 60% (Precisa de Café ☕)
+```
+
+- **⚔️ Ataque (Main Skills):** JavaScript, TypeScript, React, Node.js
+- **🛡️ Defesa (DevOps/Ferramentas):** Docker, Git, AWS, Linux
+- **✨ Magia (Soft Skills):** Resolução de Problemas, Trabalho em Equipe
+
+---
+
+## 🎒 Inventário (Tech Stack)
+
+| Equipamento | Item | Atributo |
+| :--- | :--- | :--- |
+| 🗡️ Arma Principal | **VS Code** | +50 Velocidade de Codificação |
+| 🛡️ Escudo | **Stack Overflow** | +100 Resistência a Bugs |
+| 💍 Anel Mágico | **ChatGPT** | +30 Geração de Ideias |
+| 🧪 Poção | **Café Preto** | Remove o efeito "Sono" por 4 horas |
+
+---
+
+## 🗺️ Escolha a sua Missão (Quest Log)
+
+Clique em um dos links abaixo para interagir ou ver meus projetos:
+
+*   [📜 **Missão Principal:** Ver meus repositórios mais populares](https://github.com)
+*   [🤝 **Modo Co-op:** Entre em contato para trabalharmos juntos](mailto:seu-email@email.com)
+*   [💼 **Guilda:** Veja meu histórico profissional no LinkedIn](https://linkedin.com)
+
+---
+
+## 📈 Conquistas Desbloqueadas (Achievements)
+
+- 🏅 **[Hello World]:** Escreveu a primeira linha de código sem errar a sintaxe.
+- 🏅 **[Caçador de Bugs]:** Passou 6 horas procurando um erro que era apenas um ponto e vírgula.
+- 🏅 **[Notívago]:** Fez um commit com sucesso às 03:42 da madrugada.
+
+---
+
+<p align="center">
+  <img src="https://vercel.app" alt="Status do GitHub">
+</p>
+
+<p align="center">
+  <b>Inserir Ficha 🪙 | GAME OVER? Nunca. Continue codando!</b>
+</p>
